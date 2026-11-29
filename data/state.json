@@ -1514,59 +1514,31 @@
   },
   "hot": [
     {
-      "entry": "MAD",
-      "estimated_pp": 3538300,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
       "entry": "LIS",
-      "estimated_pp": 3623200,
+      "estimated_pp": 3835376,
       "exit": "LIS",
       "inbound_date": "2027-01-11",
       "outbound_date": "2026-12-28"
     },
     {
       "entry": "LIS",
-      "estimated_pp": 3696900,
+      "estimated_pp": 3835376,
       "exit": "LIS",
       "inbound_date": "2027-01-11",
       "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3711700,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4192100,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4292100,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
     }
   ],
   "last_sweep": {
-    "at": "2026-11-29T09:24:53",
-    "candidates": 6,
-    "cheapest": 3538300,
-    "confirmed": 6,
-    "empty_final": 0,
+    "at": "2026-11-29T17:35:29",
+    "candidates": 2,
+    "cheapest": null,
+    "confirmed": 0,
+    "empty_final": 6,
     "empty_recovered": 3,
     "fail_rate": 0.0,
     "failures": 0,
     "mode": "full",
-    "queries": 16
+    "queries": 12
   },
   "max_stops": 1,
   "outbound_window": [
