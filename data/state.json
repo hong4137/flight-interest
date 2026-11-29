@@ -27,7 +27,7 @@
       "kind": "round-trip",
       "last_airlines": "에티하드항공",
       "last_price": 3748200,
-      "last_seen": "2026-11-30T02:38:09",
+      "last_seen": "2026-11-30T08:55:54",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3525100,
@@ -51,7 +51,7 @@
       "kind": "round-trip",
       "last_airlines": "에어프랑스",
       "last_price": 3696900,
-      "last_seen": "2026-11-30T02:38:15",
+      "last_seen": "2026-11-30T08:56:02",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3016600,
@@ -1529,7 +1529,7 @@
     }
   ],
   "last_sweep": {
-    "at": "2026-11-30T02:38:15",
+    "at": "2026-11-30T08:56:02",
     "candidates": 2,
     "cheapest": 3696900,
     "confirmed": 2,
