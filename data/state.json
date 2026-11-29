@@ -26,8 +26,8 @@
       "at": "2026-11-29T03:47:10",
       "kind": "round-trip",
       "last_airlines": "에티하드항공",
-      "last_price": 3623200,
-      "last_seen": "2026-11-29T09:24:46",
+      "last_price": 3748200,
+      "last_seen": "2026-11-30T02:38:09",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3525100,
@@ -51,7 +51,7 @@
       "kind": "round-trip",
       "last_airlines": "에어프랑스",
       "last_price": 3696900,
-      "last_seen": "2026-11-29T09:24:50",
+      "last_seen": "2026-11-30T02:38:15",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3016600,
@@ -1529,16 +1529,16 @@
     }
   ],
   "last_sweep": {
-    "at": "2026-11-29T17:35:29",
+    "at": "2026-11-30T02:38:15",
     "candidates": 2,
-    "cheapest": null,
-    "confirmed": 0,
-    "empty_final": 6,
-    "empty_recovered": 3,
+    "cheapest": 3696900,
+    "confirmed": 2,
+    "empty_final": 0,
+    "empty_recovered": 1,
     "fail_rate": 0.0,
     "failures": 0,
-    "mode": "full",
-    "queries": 12
+    "mode": "hot",
+    "queries": 2
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1548,7 +1548,7 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "day_used": 0,
     "month": "2026-11",
     "month_used": 0

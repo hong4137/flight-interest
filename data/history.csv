@@ -7976,3 +7976,5 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-11-29T09:24:46,round-trip,LIS,LIS,2026-12-28,2027-01-11,3623200,에티하드항공,1,gflights
 2026-11-29T09:24:50,round-trip,LIS,LIS,2026-12-29,2027-01-11,3696900,에어프랑스,1,gflights
 2026-11-29T09:24:53,round-trip,MAD,MAD,2026-12-29,2027-01-11,3711700,에어프랑스,1,gflights
+2026-11-30T02:38:09,round-trip,LIS,LIS,2026-12-28,2027-01-11,3748200,에티하드항공,1,gflights
+2026-11-30T02:38:15,round-trip,LIS,LIS,2026-12-29,2027-01-11,3696900,에어프랑스,1,gflights
