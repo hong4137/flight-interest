@@ -7970,3 +7970,9 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-11-29T03:47:13,round-trip,LIS,LIS,2026-12-29,2027-01-11,3696900,에어프랑스,1,gflights
 2026-11-29T03:47:16,round-trip,LIS,LIS,2026-12-29,2027-01-10,4192100,터키항공,1,gflights
 2026-11-29T03:47:20,round-trip,LIS,LIS,2026-12-28,2027-01-10,4292100,터키항공,1,gflights
+2026-11-29T09:24:32,round-trip,LIS,LIS,2026-12-28,2027-01-10,4292100,터키항공,1,gflights
+2026-11-29T09:24:36,round-trip,LIS,LIS,2026-12-29,2027-01-10,4192100,터키항공,1,gflights
+2026-11-29T09:24:39,round-trip,MAD,MAD,2026-12-28,2027-01-11,3538300,에티하드항공,1,gflights
+2026-11-29T09:24:46,round-trip,LIS,LIS,2026-12-28,2027-01-11,3623200,에티하드항공,1,gflights
+2026-11-29T09:24:50,round-trip,LIS,LIS,2026-12-29,2027-01-11,3696900,에어프랑스,1,gflights
+2026-11-29T09:24:53,round-trip,MAD,MAD,2026-12-29,2027-01-11,3711700,에어프랑스,1,gflights
