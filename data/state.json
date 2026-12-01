@@ -23,14 +23,14 @@
     },
     "LIS|LIS|2026-12-28|2027-01-11": {
       "airlines": "에티하드항공",
-      "at": "2026-11-29T03:47:10",
+      "at": "2026-12-01T19:36:52",
       "kind": "round-trip",
       "last_airlines": "에티하드항공",
-      "last_price": 3525100,
-      "last_seen": "2026-12-01T06:09:13",
+      "last_price": 3481300,
+      "last_seen": "2026-12-01T19:36:52",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
-      "price": 3525100,
+      "price": 3481300,
       "stops": 1
     },
     "LIS|LIS|2026-12-29|2027-01-10": {
@@ -49,9 +49,9 @@
       "airlines": "LOT 폴란드항공",
       "at": "2026-09-11T13:24:25",
       "kind": "round-trip",
-      "last_airlines": "에어프랑스",
-      "last_price": 3696900,
-      "last_seen": "2026-12-01T06:09:17",
+      "last_airlines": "에티하드항공",
+      "last_price": 3643300,
+      "last_seen": "2026-12-01T19:36:56",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3016600,
@@ -1529,9 +1529,9 @@
     }
   ],
   "last_sweep": {
-    "at": "2026-12-01T06:09:17",
+    "at": "2026-12-01T19:36:56",
     "candidates": 2,
-    "cheapest": 3525100,
+    "cheapest": 3481300,
     "confirmed": 2,
     "empty_final": 0,
     "empty_recovered": 0,
