@@ -7985,3 +7985,10 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-12-01T06:09:17,round-trip,LIS,LIS,2026-12-29,2027-01-11,3696900,에어프랑스,1,gflights
 2026-12-01T19:36:52,round-trip,LIS,LIS,2026-12-28,2027-01-11,3481300,에티하드항공,1,gflights
 2026-12-01T19:36:56,round-trip,LIS,LIS,2026-12-29,2027-01-11,3643300,에티하드항공,1,gflights
+2026-12-02T17:43:20,round-trip,LIS,LIS,2026-12-28,2027-01-10,4276200,터키항공,1,gflights
+2026-12-02T17:43:24,round-trip,LIS,LIS,2026-12-29,2027-01-10,4176200,터키항공,1,gflights
+2026-12-02T17:43:26,round-trip,MAD,MAD,2026-12-28,2027-01-11,3874000,에티하드항공,1,gflights
+2026-12-02T17:43:29,round-trip,LIS,LIS,2026-12-28,2027-01-11,3344700,에티하드항공,1,gflights
+2026-12-02T17:43:32,round-trip,LIS,LIS,2026-12-29,2027-01-11,3677800,에어프랑스,1,gflights
+2026-12-02T17:43:36,round-trip,MAD,MAD,2026-12-29,2027-01-11,3874000,에티하드항공,1,gflights
+2026-12-02T17:43:39,open-jaw,MAD,LIS,2026-12-28,2027-01-10,4144200,"Lufthansa City Airlines,루프트한자",1,serpapi
