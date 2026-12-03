@@ -1587,8 +1587,8 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-03",
-    "day_used": 1,
+    "day": "2026-12-04",
+    "day_used": 0,
     "month": "2026-12",
     "month_used": 2
   },
