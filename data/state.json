@@ -27,7 +27,7 @@
       "kind": "round-trip",
       "last_airlines": "에티하드항공",
       "last_price": 3473100,
-      "last_seen": "2026-12-04T16:43:26",
+      "last_seen": "2026-12-05T01:51:07",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3344700,
@@ -49,9 +49,9 @@
       "airlines": "LOT 폴란드항공",
       "at": "2026-09-11T13:24:25",
       "kind": "round-trip",
-      "last_airlines": "KLM",
-      "last_price": 3990200,
-      "last_seen": "2026-12-04T16:43:33",
+      "last_airlines": "터키항공",
+      "last_price": 4174100,
+      "last_seen": "2026-12-05T01:51:11",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3016600,
@@ -145,9 +145,9 @@
       "airlines": "에티하드항공",
       "at": "2026-09-26T21:57:50",
       "kind": "round-trip",
-      "last_airlines": "에티하드항공",
-      "last_price": 3871600,
-      "last_seen": "2026-12-04T16:43:43",
+      "last_airlines": "KLM",
+      "last_price": 4088000,
+      "last_seen": "2026-12-05T01:51:15",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTUFEGhwSCjIwMjctMDEtMTEoAWoFEgNNQURyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 2695400,
@@ -706,20 +706,8 @@
       ]
     },
     "round-trip": {
-      "ratio": 0.6765,
+      "ratio": 0.6799,
       "samples": [
-        [
-          4808032,
-          2810200
-        ],
-        [
-          5022747,
-          3080000
-        ],
-        [
-          5022747,
-          2810200
-        ],
         [
           5542424,
           4695600
@@ -1507,6 +1495,18 @@
         [
           5955349,
           3874000
+        ],
+        [
+          5602167,
+          3473100
+        ],
+        [
+          5602367,
+          4174100
+        ],
+        [
+          5923033,
+          4088000
         ]
       ]
     }
@@ -1519,65 +1519,37 @@
   "hot": [
     {
       "entry": "LIS",
-      "estimated_pp": 3344700,
+      "estimated_pp": 3473100,
       "exit": "LIS",
       "inbound_date": "2027-01-11",
       "outbound_date": "2026-12-28"
     },
     {
-      "entry": "LIS",
-      "estimated_pp": 3677800,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
       "entry": "MAD",
-      "estimated_pp": 3874000,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3874000,
+      "estimated_pp": 4088000,
       "exit": "MAD",
       "inbound_date": "2027-01-11",
       "outbound_date": "2026-12-29"
     },
     {
-      "entry": "MAD",
-      "estimated_pp": 4144200,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
-    },
-    {
       "entry": "LIS",
-      "estimated_pp": 4176200,
+      "estimated_pp": 4174100,
       "exit": "LIS",
-      "inbound_date": "2027-01-10",
+      "inbound_date": "2027-01-11",
       "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4276200,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
     }
   ],
   "last_sweep": {
-    "at": "2026-12-04T16:43:59",
-    "candidates": 7,
+    "at": "2026-12-05T01:51:15",
+    "candidates": 3,
     "cheapest": 3473100,
-    "confirmed": 7,
-    "empty_final": 0,
+    "confirmed": 3,
+    "empty_final": 1,
     "empty_recovered": 1,
     "fail_rate": 0.0,
     "failures": 0,
-    "mode": "hot",
-    "queries": 6
+    "mode": "full",
+    "queries": 13
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1587,8 +1559,8 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-04",
-    "day_used": 1,
+    "day": "2026-12-05",
+    "day_used": 0,
     "month": "2026-12",
     "month_used": 3
   },
