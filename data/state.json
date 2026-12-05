@@ -51,7 +51,7 @@
       "kind": "round-trip",
       "last_airlines": "터키항공",
       "last_price": 4167300,
-      "last_seen": "2026-12-05T08:45:25",
+      "last_seen": "2026-12-06T02:00:37",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3016600,
@@ -1540,12 +1540,12 @@
     }
   ],
   "last_sweep": {
-    "at": "2026-12-05T16:20:57",
+    "at": "2026-12-06T02:00:37",
     "candidates": 3,
-    "cheapest": null,
-    "confirmed": 0,
-    "empty_final": 3,
-    "empty_recovered": 0,
+    "cheapest": 4167300,
+    "confirmed": 1,
+    "empty_final": 2,
+    "empty_recovered": 1,
     "fail_rate": 0.0,
     "failures": 0,
     "mode": "hot",
@@ -1559,7 +1559,7 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-05",
+    "day": "2026-12-06",
     "day_used": 0,
     "month": "2026-12",
     "month_used": 3
