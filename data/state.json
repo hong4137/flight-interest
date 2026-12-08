@@ -39,7 +39,7 @@
       "kind": "round-trip",
       "last_airlines": "터키항공",
       "last_price": 4164000,
-      "last_seen": "2026-12-08T13:12:23",
+      "last_seen": "2026-12-09T01:30:58",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTAoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3017000,
@@ -74,8 +74,8 @@
       "at": "2026-10-21T16:25:24",
       "kind": "open-jaw",
       "last_airlines": "Lufthansa City Airlines,루프트한자",
-      "last_price": 4128000,
-      "last_seen": "2026-12-08T13:12:59",
+      "last_price": 4127000,
+      "last_seen": "2026-12-09T01:31:11",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTUFEGhwSCjIwMjctMDEtMTAoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAED&hl=ko&curr=KRW",
       "price": 2807400,
@@ -169,7 +169,7 @@
   "cabin": "business",
   "calibration": {
     "open-jaw": {
-      "ratio": 0.8243,
+      "ratio": 0.8249,
       "samples": [
         [
           4681568,
@@ -706,16 +706,16 @@
         [
           4893147,
           4128000
+        ],
+        [
+          4900023,
+          4127000
         ]
       ]
     },
     "round-trip": {
       "ratio": 0.6856,
       "samples": [
-        [
-          4802613,
-          2815500
-        ],
         [
           5016778,
           3085300
@@ -1511,6 +1511,10 @@
         [
           5926868,
           4104100
+        ],
+        [
+          5236423,
+          4164000
         ]
       ]
     }
@@ -1523,21 +1527,7 @@
   "hot": [
     {
       "entry": "MAD",
-      "estimated_pp": 4042000,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 4104100,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 4128000,
+      "estimated_pp": 4127000,
       "exit": "LIS",
       "inbound_date": "2027-01-10",
       "outbound_date": "2026-12-28"
@@ -1548,40 +1538,19 @@
       "exit": "LIS",
       "inbound_date": "2027-01-10",
       "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4164000,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4264000,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4264000,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
     }
   ],
   "last_sweep": {
-    "at": "2026-12-08T13:12:59",
-    "candidates": 7,
-    "cheapest": 4042000,
-    "confirmed": 7,
-    "empty_final": 0,
-    "empty_recovered": 5,
+    "at": "2026-12-09T01:31:11",
+    "candidates": 2,
+    "cheapest": 4127000,
+    "confirmed": 2,
+    "empty_final": 3,
+    "empty_recovered": 6,
     "fail_rate": 0.0,
     "failures": 0,
     "mode": "full",
-    "queries": 16
+    "queries": 11
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1591,10 +1560,10 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "day_used": 1,
     "month": "2026-12",
-    "month_used": 4
+    "month_used": 5
   },
   "target_per_person": 2900000,
   "version": 1
