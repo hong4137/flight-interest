@@ -38,8 +38,8 @@
       "at": "2026-09-14T01:09:34",
       "kind": "round-trip",
       "last_airlines": "터키항공",
-      "last_price": 4164000,
-      "last_seen": "2026-12-09T01:30:58",
+      "last_price": 4160000,
+      "last_seen": "2026-12-09T11:26:19",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTAoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 3017000,
@@ -75,7 +75,7 @@
       "kind": "open-jaw",
       "last_airlines": "Lufthansa City Airlines,루프트한자",
       "last_price": 4127000,
-      "last_seen": "2026-12-09T01:31:11",
+      "last_seen": "2026-12-09T11:26:18",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTUFEGhwSCjIwMjctMDEtMTAoAWoFEgNMSVNyBRIDSUNOQgIBAUgDiAEBmAED&hl=ko&curr=KRW",
       "price": 2807400,
@@ -1541,16 +1541,16 @@
     }
   ],
   "last_sweep": {
-    "at": "2026-12-09T01:31:11",
+    "at": "2026-12-09T11:26:19",
     "candidates": 2,
     "cheapest": 4127000,
     "confirmed": 2,
-    "empty_final": 3,
-    "empty_recovered": 6,
+    "empty_final": 0,
+    "empty_recovered": 0,
     "fail_rate": 0.0,
     "failures": 0,
-    "mode": "full",
-    "queries": 11
+    "mode": "hot",
+    "queries": 1
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1561,9 +1561,9 @@
   "rotation": {},
   "serpapi": {
     "day": "2026-12-09",
-    "day_used": 1,
+    "day_used": 2,
     "month": "2026-12",
-    "month_used": 5
+    "month_used": 6
   },
   "target_per_person": 2900000,
   "version": 1
