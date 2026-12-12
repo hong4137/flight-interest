@@ -8065,3 +8065,10 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-12-11T23:47:28,round-trip,LIS,LIS,2026-12-29,2027-01-11,3433000,에티하드항공,1,gflights
 2026-12-11T23:47:35,round-trip,LIS,LIS,2026-12-28,2027-01-10,3598500,터키항공,1,gflights
 2026-12-11T23:47:44,round-trip,LIS,LIS,2026-12-28,2027-01-11,3433000,에티하드항공,1,gflights
+2026-12-12T16:33:52,round-trip,MAD,MAD,2026-12-28,2027-01-11,3446900,에티하드항공,1,gflights
+2026-12-12T16:33:55,round-trip,MAD,MAD,2026-12-29,2027-01-11,3440900,터키항공,1,gflights
+2026-12-12T16:33:58,open-jaw,MAD,LIS,2026-12-28,2027-01-10,3581000,터키항공,1,serpapi
+2026-12-12T16:33:59,round-trip,LIS,LIS,2026-12-29,2027-01-10,3500800,터키항공,1,gflights
+2026-12-12T16:34:03,round-trip,LIS,LIS,2026-12-29,2027-01-11,3500800,터키항공,1,gflights
+2026-12-12T16:34:20,round-trip,LIS,LIS,2026-12-28,2027-01-10,3600800,터키항공,1,gflights
+2026-12-12T16:34:28,round-trip,LIS,LIS,2026-12-28,2027-01-11,3435700,에티하드항공,1,gflights
