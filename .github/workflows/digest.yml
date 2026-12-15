@@ -28,6 +28,21 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # cards/<오늘(KST)>.md 가 있으면 그날 여행 준비 카드를 평소 요약 대신 보낸다.
+      # src.main digest 가 보낸 뒤 data/digest_override.md 를 지우므로, 원본인
+      # cards/ 는 그대로 남고 다음 날은 그날 카드로 다시 채워진다.
+      - name: 오늘 카드 준비
+        run: |
+          # date 의 TZ 는 tzdata 가 없으면 조용히 UTC 로 떨어진다. 감시·요약이 쓰는
+          # src/clock.py 의 KST 시계를 그대로 써서 날짜가 어긋날 여지를 없앤다.
+          today=$(python -c "from src.clock import today; print(today().isoformat())")
+          if [ -f "cards/$today.md" ]; then
+            cp "cards/$today.md" data/digest_override.md
+            echo "오늘 카드: cards/$today.md"
+          else
+            echo "오늘 카드 없음 - 평소 요약을 보냅니다"
+          fi
+
       - name: 일일 요약 발송
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
