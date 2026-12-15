@@ -107,14 +107,28 @@ def cmd_digest(args) -> int:
     # 평소 요약 대신 한 번만 다른 글을 보내고 싶을 때 쓰는 자리.
     # 파일이 있으면 그 내용을 보내고 **곧바로 지운다** — 지우지 않으면
     # 매일 같은 글이 나간다. 다음 날부터는 저절로 평소 요약으로 돌아온다.
+    # 1순위: 아직 안 보낸 여행 준비 카드. 2순위: 1회용 교체 파일. 3순위: 평소 요약.
+    from . import cards
+    from .clock import today as kst_today
+
+    card = cards.pending(kst_today())
     override = DATA_DIR / "digest_override.md"
-    one_shot = override.exists()
-    text = override.read_text(encoding="utf-8").strip() if one_shot else format_digest(cfg, store)
+    one_shot = override.exists() and card is None
+
+    if card is not None:
+        card_day, card_path = card
+        text = cards.read(card_day, card_path, kst_today())
+    elif one_shot:
+        text = override.read_text(encoding="utf-8").strip()
+    else:
+        text = format_digest(cfg, store)
 
     plain = text
     for tag in ("<b>", "</b>", "<i>", "</i>"):
         plain = plain.replace(tag, "")
-    if one_shot:
+    if card is not None:
+        print("[여행 준비 카드] %s" % card[1])
+    elif one_shot:
         print("[1회용 교체] %s" % override)
     print(plain)
 
@@ -123,6 +137,9 @@ def cmd_digest(args) -> int:
         return 0
 
     ok = send(cfg, text, silent=True)
+    if ok and card is not None:
+        cards.mark_sent(card[0])
+        print("\n[카드] 보냈으므로 %s 를 보낸 목록에 적었습니다." % card[0].isoformat())
     if ok and one_shot:
         override.unlink()
         print("\n[1회용] 보냈으므로 교체 파일을 지웠습니다. 내일부터는 평소 요약입니다.")

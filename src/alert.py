@@ -208,6 +208,13 @@ def format_deal(deal: Deal, cfg: Config, decision: AlertDecision) -> str:
     return "\n".join(lines)
 
 
+# 이보다 오래 못 본 관측은 "최근 조회" 가 아니다. 2026-12-16 에 이 눈금이 없어서
+# 9월 26일에 딱 한 번 본 270만원이 석 달 내내 요약 1위에 링크까지 달려 올라갔고,
+# 덕분에 "목표 290만원 달성 상태" 가 함께 찍혔다. 실제로 살 수 있는 값은 그때
+# 344만원이었다. 7일은 full 스윕이 모든 조합을 한 바퀴 도는 데 걸리는 시간이다.
+DIGEST_FRESH_DAYS = 7
+
+
 def format_digest(cfg: Config, store: Store) -> str:
     rows = read_history(days=7)
     best_map = store.state.get("best_by_route", {})
@@ -217,7 +224,24 @@ def format_digest(cfg: Config, store: Store) -> str:
     def current(info: dict) -> int:
         return int(info.get("last_price") or info["price"])
 
-    ranked = sorted(best_map.items(), key=lambda kv: current(kv[1]))[: cfg.digest_top_n]
+    def fresh(info: dict) -> bool:
+        """최근에 실제로 본 값인가. 못 본 지 오래면 살 수 있다고 말하지 않는다."""
+        seen = info.get("last_seen") or info.get("at")
+        if not seen:
+            return False
+        try:
+            when = datetime.fromisoformat(seen)
+        except ValueError:
+            return False
+        return (now() - when).days < DIGEST_FRESH_DAYS
+
+    live = {k: v for k, v in best_map.items() if fresh(v)}
+    stale_count = len(best_map) - len(live)
+    if not live and best_map:
+        # 스윕이 오래 멈춘 경우. 비워 두는 것보다 낡았다고 밝히고 보여 주는 편이 낫다.
+        live = best_map
+
+    ranked = sorted(live.items(), key=lambda kv: current(kv[1]))[: cfg.digest_top_n]
 
     lines = ["📊 <b>일일 요약</b> · {}".format(md(now())), ""]
 
@@ -261,7 +285,7 @@ def format_digest(cfg: Config, store: Store) -> str:
                 detail += ' · <a href="{}">열기</a>'.format(_esc(link))
             lines.append("    {}".format(detail))
 
-    current_best = min((current(v) for v in best_map.values()), default=None)
+    current_best = min((current(v) for v in live.values()), default=None)
     gb = {"price": current_best} if current_best is not None else None
     if gb:
         gap = gb["price"] - cfg.threshold_pp
@@ -275,6 +299,13 @@ def format_digest(cfg: Config, store: Store) -> str:
                     won(cfg.threshold_pp), won(gap), pct
                 ),
             ]
+
+    if stale_count:
+        lines.append(
+            "<i>{}일 넘게 못 본 조합 {}개는 뺐습니다</i>".format(
+                DIGEST_FRESH_DAYS, stale_count
+            )
+        )
 
     if rows:
         prices = [r["price_per_person"] for r in rows]

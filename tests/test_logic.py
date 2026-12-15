@@ -236,6 +236,47 @@ def test_다이제스트가_route_key_를_바르게_분해한다(cfg, store):
     assert "ICN→FCO / BCN→ICN" in text and "오픈조" in text
 
 
+def _aged(store, route_key: str, days: int) -> None:
+    """그 조합을 며칠 전에 본 것으로 만든다."""
+    from src.clock import now as kst_now
+    seen = (kst_now() - timedelta(days=days)).isoformat(timespec="seconds")
+    store.state["best_by_route"][route_key]["last_seen"] = seen
+
+
+def test_오래_못_본_가격은_최근_조회라고_말하지_않는다(cfg, store):
+    """2026-12-16 결함. 9월에 한 번 본 270만원이 석 달 내내 요약 1위에 링크까지
+    달려 올라갔고 '목표 달성' 까지 찍혔다. 실제로 살 수 있는 값은 344만원이었다."""
+    evaluate(make_deal(2_700_000, entry="MAD", exit_city="MAD"), store, cfg)
+    evaluate(make_deal(3_440_000, entry="LIS", exit_city="LIS"), store, cfg)
+    keys = list(store.state["best_by_route"])
+    stale = [k for k in keys if k.startswith("MAD|MAD")][0]
+    _aged(store, stale, 90)
+
+    text = format_digest(cfg, store)
+    assert "270만원" not in text, "석 달 된 값을 최근 조회라고 내놓았다"
+    assert "344만원" in text
+    assert "목표" in text and "달성" not in text
+    assert "1개는 뺐습니다" in text
+
+
+def test_모두_오래되었으면_숨기지_않고_낡았다고_밝힌다(cfg, store):
+    """스윕이 오래 멈춘 경우. 아무것도 안 보여 주는 것보다는 낫다."""
+    evaluate(make_deal(2_700_000, entry="MAD", exit_city="MAD"), store, cfg)
+    for k in list(store.state["best_by_route"]):
+        _aged(store, k, 90)
+    text = format_digest(cfg, store)
+    assert "270만원" in text
+    assert "1개는 뺐습니다" in text
+
+
+def test_최근에_본_값은_그대로_쓴다(cfg, store):
+    evaluate(make_deal(2_700_000, entry="MAD", exit_city="MAD"), store, cfg)
+    _aged(store, list(store.state["best_by_route"])[0], 1)
+    text = format_digest(cfg, store)
+    assert "270만원" in text
+    assert "뺐습니다" not in text
+
+
 # ── 확인 슬롯 배분 ───────────────────────────────────────────
 
 class _FakeSerp:
