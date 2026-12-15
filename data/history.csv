@@ -8098,3 +8098,15 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-12-15T07:14:47,round-trip,LIS,LIS,2026-12-29,2027-01-10,3504100,터키항공,1,gflights
 2026-12-15T07:14:50,round-trip,LIS,LIS,2026-12-28,2027-01-10,3604100,터키항공,1,gflights
 2026-12-15T07:15:00,open-jaw,MAD,LIS,2026-12-28,2027-01-10,3584200,터키항공,1,serpapi
+2026-12-16T01:38:47,round-trip,BCN,BCN,2026-12-28,2027-01-11,3415200,에티하드항공,1,gflights
+2026-12-16T01:38:49,round-trip,BCN,BCN,2026-12-29,2027-01-11,3415200,에티하드항공,1,gflights
+2026-12-16T01:38:54,round-trip,BCN,BCN,2026-12-28,2027-01-10,3275200,에티하드항공,1,gflights
+2026-12-16T01:38:56,round-trip,BCN,BCN,2026-12-29,2027-01-10,3275200,에티하드항공,1,gflights
+2026-12-16T01:39:00,round-trip,LIS,LIS,2026-12-28,2027-01-10,3453900,에티하드항공,1,gflights
+2026-12-16T01:39:02,round-trip,LIS,LIS,2026-12-29,2027-01-10,3504100,터키항공,1,gflights
+2026-12-16T01:39:09,round-trip,MAD,MAD,2026-12-28,2027-01-11,3544000,터키항공,1,gflights
+2026-12-16T01:39:16,round-trip,LIS,LIS,2026-12-28,2027-01-11,3338000,에티하드항공,1,gflights
+2026-12-16T01:39:20,round-trip,LIS,LIS,2026-12-29,2027-01-11,3468900,에티하드항공,1,gflights
+2026-12-16T01:39:24,round-trip,MAD,MAD,2026-12-29,2027-01-11,3444000,터키항공,1,gflights
+2026-12-16T01:39:33,open-jaw,MAD,BCN,2026-12-28,2027-01-11,3536100,터키항공,1,serpapi
+2026-12-16T01:39:42,open-jaw,MAD,BCN,2026-12-29,2027-01-11,3436100,터키항공,1,serpapi
