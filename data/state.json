@@ -1615,16 +1615,16 @@
   },
   "hot": [],
   "last_sweep": {
-    "at": "2026-12-17T09:54:07",
+    "at": "2026-12-17T16:01:20",
     "candidates": 0,
     "cheapest": null,
     "confirmed": 0,
-    "empty_final": 14,
+    "empty_final": 0,
     "empty_recovered": 0,
-    "fail_rate": 0.067,
-    "failures": 1,
-    "mode": "full",
-    "queries": 15
+    "fail_rate": 0.0,
+    "failures": 0,
+    "mode": "hot",
+    "queries": 0
   },
   "max_stops": 1,
   "outbound_window": [
