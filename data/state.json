@@ -1613,103 +1613,18 @@
     "price": 2683900,
     "route_key": "MAD|MAD|2026-12-29|2027-01-12"
   },
-  "hot": [
-    {
-      "entry": "BCN",
-      "estimated_pp": 3275200,
-      "exit": "BCN",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "BCN",
-      "estimated_pp": 3275200,
-      "exit": "BCN",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 3338000,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "BCN",
-      "estimated_pp": 3415200,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "BCN",
-      "estimated_pp": 3415200,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3436100,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3444000,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 3453900,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 3468900,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3536100,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 3498522,
-      "exit": "LIS",
-      "inbound_date": "2027-01-10",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "MAD",
-      "estimated_pp": 3695041,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    }
-  ],
+  "hot": [],
   "last_sweep": {
-    "at": "2026-12-17T03:51:50",
-    "candidates": 12,
-    "cheapest": 3114700,
-    "confirmed": 2,
-    "empty_final": 6,
+    "at": "2026-12-17T09:54:07",
+    "candidates": 0,
+    "cheapest": null,
+    "confirmed": 0,
+    "empty_final": 14,
     "empty_recovered": 0,
-    "fail_rate": 0.4,
-    "failures": 4,
-    "mode": "hot",
-    "queries": 10
+    "fail_rate": 0.067,
+    "failures": 1,
+    "mode": "full",
+    "queries": 15
   },
   "max_stops": 1,
   "outbound_window": [
