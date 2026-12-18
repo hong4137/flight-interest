@@ -58,6 +58,18 @@
       "price": 3173000,
       "stops": 1
     },
+    "LIS|BCN|2026-12-29|2027-01-11": {
+      "airlines": "에티하드항공",
+      "at": "2026-12-19T01:48:02",
+      "kind": "open-jaw",
+      "last_airlines": "에티하드항공",
+      "last_price": 3409800,
+      "last_seen": "2026-12-19T01:48:02",
+      "last_stops": 1,
+      "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTElTGhwSCjIwMjctMDEtMTEoAWoFEgNCQ05yBRIDSUNOQgIBAUgDiAEBmAED&hl=ko&curr=KRW",
+      "price": 3409800,
+      "stops": 1
+    },
     "LIS|LIS|2026-12-28|2027-01-10": {
       "airlines": "에티하드항공",
       "at": "2026-12-16T16:58:09",
@@ -119,15 +131,15 @@
       "stops": 1
     },
     "MAD|BCN|2026-12-28|2027-01-11": {
-      "airlines": "터키항공",
-      "at": "2026-12-16T01:39:33",
+      "airlines": "에티하드항공",
+      "at": "2026-12-19T01:47:50",
       "kind": "open-jaw",
-      "last_airlines": "터키항공",
-      "last_price": 4614700,
-      "last_seen": "2026-12-17T03:51:14",
+      "last_airlines": "에티하드항공",
+      "last_price": 3182400,
+      "last_seen": "2026-12-19T01:47:50",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjgoAWoFEgNJQ05yBRIDTUFEGhwSCjIwMjctMDEtMTEoAWoFEgNCQ05yBRIDSUNOQgIBAUgDiAEBmAED&hl=ko&curr=KRW",
-      "price": 3536100,
+      "price": 3182400,
       "stops": 1
     },
     "MAD|BCN|2026-12-29|2027-01-11": {
@@ -242,7 +254,7 @@
   "cabin": "business",
   "calibration": {
     "open-jaw": {
-      "ratio": 0.8249,
+      "ratio": 0.8238,
       "samples": [
         [
           4681568,
@@ -799,6 +811,14 @@
         [
           4524896,
           3436100
+        ],
+        [
+          4211087,
+          3182400
+        ],
+        [
+          4543587,
+          3409800
         ]
       ]
     },
@@ -1613,18 +1633,33 @@
     "price": 2683900,
     "route_key": "MAD|MAD|2026-12-29|2027-01-12"
   },
-  "hot": [],
+  "hot": [
+    {
+      "entry": "MAD",
+      "estimated_pp": 3182400,
+      "exit": "BCN",
+      "inbound_date": "2027-01-11",
+      "outbound_date": "2026-12-28"
+    },
+    {
+      "entry": "LIS",
+      "estimated_pp": 3409800,
+      "exit": "BCN",
+      "inbound_date": "2027-01-11",
+      "outbound_date": "2026-12-29"
+    }
+  ],
   "last_sweep": {
-    "at": "2026-12-18T20:05:51",
-    "candidates": 0,
-    "cheapest": null,
-    "confirmed": 0,
-    "empty_final": 0,
-    "empty_recovered": 0,
-    "fail_rate": 0.0,
-    "failures": 0,
-    "mode": "hot",
-    "queries": 0
+    "at": "2026-12-19T01:48:02",
+    "candidates": 2,
+    "cheapest": 3182400,
+    "confirmed": 2,
+    "empty_final": 9,
+    "empty_recovered": 3,
+    "fail_rate": 0.2,
+    "failures": 3,
+    "mode": "full",
+    "queries": 15
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1634,10 +1669,10 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-18",
-    "day_used": 0,
+    "day": "2026-12-19",
+    "day_used": 2,
     "month": "2026-12",
-    "month_used": 23
+    "month_used": 25
   },
   "target_per_person": 2900000,
   "version": 1
