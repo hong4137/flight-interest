@@ -8123,3 +8123,5 @@ found_at,kind,entry,exit,outbound_date,inbound_date,price_per_person,airlines,st
 2026-12-17T03:51:14,open-jaw,MAD,BCN,2026-12-28,2027-01-11,4614700,터키항공,1,serpapi
 2026-12-19T01:47:50,open-jaw,MAD,BCN,2026-12-28,2027-01-11,3182400,에티하드항공,1,serpapi
 2026-12-19T01:48:02,open-jaw,LIS,BCN,2026-12-29,2027-01-11,3409800,에티하드항공,1,serpapi
+2026-12-19T06:01:22,open-jaw,MAD,BCN,2026-12-28,2027-01-11,3182400,에티하드항공,1,serpapi
+2026-12-19T06:01:25,open-jaw,LIS,BCN,2026-12-29,2027-01-11,3409800,에티하드항공,1,serpapi
