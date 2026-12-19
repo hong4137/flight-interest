@@ -1633,33 +1633,18 @@
     "price": 2683900,
     "route_key": "MAD|MAD|2026-12-29|2027-01-12"
   },
-  "hot": [
-    {
-      "entry": "MAD",
-      "estimated_pp": 3182400,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-28"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 3409800,
-      "exit": "BCN",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    }
-  ],
+  "hot": [],
   "last_sweep": {
-    "at": "2026-12-19T06:01:25",
-    "candidates": 2,
-    "cheapest": 3182400,
-    "confirmed": 2,
-    "empty_final": 0,
+    "at": "2026-12-19T09:18:20",
+    "candidates": 0,
+    "cheapest": null,
+    "confirmed": 0,
+    "empty_final": 15,
     "empty_recovered": 0,
     "fail_rate": 0.0,
     "failures": 0,
-    "mode": "hot",
-    "queries": 0
+    "mode": "full",
+    "queries": 15
   },
   "max_stops": 1,
   "outbound_window": [
