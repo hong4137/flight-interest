@@ -1635,7 +1635,7 @@
   },
   "hot": [],
   "last_sweep": {
-    "at": "2026-12-27T23:21:56",
+    "at": "2026-12-28T04:34:13",
     "candidates": 0,
     "cheapest": null,
     "confirmed": 0,
@@ -1654,7 +1654,7 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "day_used": 0,
     "month": "2026-12",
     "month_used": 27
