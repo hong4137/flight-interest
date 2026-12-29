@@ -230,9 +230,9 @@
       "airlines": "에티하드항공",
       "at": "2026-09-26T21:57:50",
       "kind": "round-trip",
-      "last_airlines": "터키항공",
-      "last_price": 3441700,
-      "last_seen": "2026-12-16T16:58:01",
+      "last_airlines": "에미레이트항공",
+      "last_price": 4468500,
+      "last_seen": "2026-12-29T17:05:19",
       "last_stops": 1,
       "link": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMjkoAWoFEgNJQ05yBRIDTUFEGhwSCjIwMjctMDEtMTEoAWoFEgNNQURyBRIDSUNOQgIBAUgDiAEBmAEB&hl=ko&curr=KRW",
       "price": 2695400,
@@ -825,10 +825,6 @@
     "round-trip": {
       "ratio": 0.6856,
       "samples": [
-        [
-          4770042,
-          2795200
-        ],
         [
           5178540,
           3889500
@@ -1624,6 +1620,10 @@
         [
           5694803,
           3444000
+        ],
+        [
+          6083495,
+          4468500
         ]
       ]
     }
@@ -1633,18 +1633,33 @@
     "price": 2683900,
     "route_key": "MAD|MAD|2026-12-29|2027-01-12"
   },
-  "hot": [],
+  "hot": [
+    {
+      "entry": "MAD",
+      "estimated_pp": 4468500,
+      "exit": "MAD",
+      "inbound_date": "2027-01-11",
+      "outbound_date": "2026-12-29"
+    },
+    {
+      "entry": "LIS",
+      "estimated_pp": 4286327,
+      "exit": "LIS",
+      "inbound_date": "2027-01-11",
+      "outbound_date": "2026-12-29"
+    }
+  ],
   "last_sweep": {
-    "at": "2026-12-29T09:58:18",
-    "candidates": 0,
-    "cheapest": null,
-    "confirmed": 0,
-    "empty_final": 15,
-    "empty_recovered": 0,
-    "fail_rate": 0.0,
-    "failures": 0,
+    "at": "2026-12-29T17:05:34",
+    "candidates": 2,
+    "cheapest": 4468500,
+    "confirmed": 1,
+    "empty_final": 6,
+    "empty_recovered": 2,
+    "fail_rate": 0.235,
+    "failures": 4,
     "mode": "full",
-    "queries": 15
+    "queries": 17
   },
   "max_stops": 1,
   "outbound_window": [
