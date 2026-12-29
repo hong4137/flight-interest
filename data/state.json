@@ -1635,14 +1635,14 @@
   },
   "hot": [],
   "last_sweep": {
-    "at": "2026-12-29T01:16:00",
+    "at": "2026-12-29T09:58:18",
     "candidates": 0,
     "cheapest": null,
     "confirmed": 0,
-    "empty_final": 12,
+    "empty_final": 15,
     "empty_recovered": 0,
-    "fail_rate": 0.133,
-    "failures": 2,
+    "fail_rate": 0.0,
+    "failures": 0,
     "mode": "full",
     "queries": 15
   },
