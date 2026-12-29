@@ -1633,33 +1633,18 @@
     "price": 2683900,
     "route_key": "MAD|MAD|2026-12-29|2027-01-12"
   },
-  "hot": [
-    {
-      "entry": "MAD",
-      "estimated_pp": 4468500,
-      "exit": "MAD",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    },
-    {
-      "entry": "LIS",
-      "estimated_pp": 4286327,
-      "exit": "LIS",
-      "inbound_date": "2027-01-11",
-      "outbound_date": "2026-12-29"
-    }
-  ],
+  "hot": [],
   "last_sweep": {
-    "at": "2026-12-29T17:05:34",
-    "candidates": 2,
-    "cheapest": 4468500,
-    "confirmed": 1,
-    "empty_final": 6,
-    "empty_recovered": 2,
-    "fail_rate": 0.235,
-    "failures": 4,
+    "at": "2026-12-30T01:26:47",
+    "candidates": 0,
+    "cheapest": null,
+    "confirmed": 0,
+    "empty_final": 15,
+    "empty_recovered": 0,
+    "fail_rate": 0.0,
+    "failures": 0,
     "mode": "full",
-    "queries": 17
+    "queries": 15
   },
   "max_stops": 1,
   "outbound_window": [
@@ -1669,7 +1654,7 @@
   "passengers": 2,
   "rotation": {},
   "serpapi": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "day_used": 0,
     "month": "2026-12",
     "month_used": 27
